@@ -32,11 +32,11 @@ improvement and policy enforcement.
 The Docker Scout work is organized into phases to reflect a practical
 engineering approach:
 
-1.  Baseline scanning --- establish current risk
-2.  Improvements --- reduce vulnerabilities
-3.  Comparisons --- measure changes
-4.  SBOM analysis --- understand dependencies
-5.  Policy thinking --- prepare for CI enforcement
+1.  Baseline scanning - establish current risk
+2.  Improvements - reduce vulnerabilities
+3.  Comparisons - measure changes
+4.  SBOM analysis - understand dependencies
+5.  Policy thinking - prepare for CI enforcement
 
 Phase 1 (baseline) is implemented.
 
